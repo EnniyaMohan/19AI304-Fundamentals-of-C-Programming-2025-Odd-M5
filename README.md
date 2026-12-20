@@ -39,7 +39,11 @@
 ### Step 12: 
   Stop
 # Program:
+<img width="1917" height="965" alt="Screenshot 2026-12-20 174751" src="https://github.com/user-attachments/assets/1b5c61e5-61b5-4fae-beaa-e041568cdf91" />
+
 # Output:
+<img width="1917" height="965" alt="Screenshot 2026-12-20 174751" src="https://github.com/user-attachments/assets/857352db-2ab7-4a07-9c5c-3a03238956cb" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -77,7 +81,11 @@
 ### Step 10:
   Stop
 # Program:
+<img width="1915" height="911" alt="Screenshot 2026-12-20 175446" src="https://github.com/user-attachments/assets/b8443e88-9a04-4361-8957-fdbb2f09e053" />
+
 # Output:
+<img width="1915" height="911" alt="Screenshot 2026-12-20 175446" src="https://github.com/user-attachments/assets/b155b7bd-88d3-4177-9238-6c3f0e2b62f9" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -119,7 +127,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 12:
   Stop
 # Program:
+<img width="1917" height="906" alt="Screenshot 2026-12-20 175745" src="https://github.com/user-attachments/assets/f195d48c-0fc3-443c-83fd-ce360e06dc26" />
+
 # Output:
+<img width="1917" height="906" alt="Screenshot 2026-12-20 175745" src="https://github.com/user-attachments/assets/8ec5b15e-e778-415b-924b-4a06901779a8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -161,7 +173,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="1911" height="902" alt="Screenshot 2026-12-20 234736" src="https://github.com/user-attachments/assets/1d794754-1bb3-4853-863e-8d97defb3b3f" />
+
 # Output:
+<img width="1911" height="902" alt="Screenshot 2026-12-20 234736" src="https://github.com/user-attachments/assets/5143b092-8343-446e-8fd6-39550a3a1e22" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -197,6 +213,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1906" height="913" alt="Screenshot 2026-12-20 180138" src="https://github.com/user-attachments/assets/16071186-408b-4888-8543-f0129169ea44" />
+
 # Output:
+<img width="1906" height="913" alt="Screenshot 2026-12-20 180138" src="https://github.com/user-attachments/assets/d5cdea67-ed37-4fcc-85a4-0afa347f7856" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
